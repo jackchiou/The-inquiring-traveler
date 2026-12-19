@@ -2,7 +2,10 @@
 title: 追問的旅人
 render_with_liquid: " false"
 ---
-本網頁為[[〈追問的旅人〉]]線上版，部分內容涉及隱私作者將不發佈在網頁上。
+
+本網頁為[[〈追問的旅人〉]]線上版。
+
+點選 [[〈追問的旅人〉]] 即可開始閱讀本書線上版。部分涉及隱私的內容不會刊載於網站。
 
 [Repository](https://github.com/jackchiou/The-inquiring-traveler)
 

@@ -7,8 +7,6 @@ render_with_liquid: " false"
 
 點選 [[〈追問的旅人〉]] 即可開始閱讀本書線上版。部分涉及隱私的內容不會刊載於網站。
 
-[Repository](https://github.com/jackchiou/The-inquiring-traveler)
-
 English version check up [The inquiring traveler](https://jackchiou.github.io/The-inquiring-traveler-en-us/)
 
 本網站原創內容的著作權與使用條款，請見[[著作權與授權]]。
